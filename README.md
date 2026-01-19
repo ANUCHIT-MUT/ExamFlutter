@@ -9,13 +9,13 @@
 
 ## Navigation Flow Diagram
 
-![Navigation Flow Diagram](uploaded_image_1768803416503.png)
+![Navigation Flow Diagram](Untitled%20Diagram.drawio%20(1).png)
 
 ---
 
 ## Wireframe
 
-![Wireframe](uploaded_image_1768805847173.png)
+![Wireframe](Wireframe.png)
 
 | Frame | หน้าจอ | องค์ประกอบ |
 |-------|--------|------------|
